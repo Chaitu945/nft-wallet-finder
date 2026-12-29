@@ -1,0 +1,7 @@
+# Private: API keys, your wallet list and results that link to your wallets
+.env
+wallets.txt
+holders_*.json
+*.csv
+
+__pycache__/

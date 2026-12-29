@@ -1,0 +1,2 @@
+# One public wallet address per line. Never put private keys here.
+0x0000000000000000000000000000000000000000
